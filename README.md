@@ -1,1 +1,1 @@
-# this repo to explore git and github
+# This repo to explore git and github
